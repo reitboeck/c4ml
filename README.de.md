@@ -46,7 +46,7 @@ Verwende Node.js 24.15.0 oder eine neuere Version der 24er-Reihe sowie die in
 `package.json` festgelegte pnpm-Version:
 
 ```shell
-git clone https://github.com/indianerbande/c4ml.git
+git clone https://github.com/reitboeck/c4ml.git
 cd c4ml
 corepack enable
 corepack prepare pnpm@11.24.0 --activate

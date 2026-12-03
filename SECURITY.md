@@ -14,7 +14,7 @@ exist yet.
 Do not disclose a suspected vulnerability in a public issue. Use GitHub's
 private vulnerability-reporting form for this repository:
 
-https://github.com/indianerbande/c4ml/security/advisories/new
+https://github.com/reitboeck/c4ml/security/advisories/new
 
 Include the affected commit or version, operating system, reproduction steps,
 and expected impact. Remove architecture documents, access tokens, personal

@@ -96,7 +96,7 @@ module.exports = {
           section: "devel",
           priority: "optional",
           maintainer: "C4thedral contributors",
-          homepage: "https://github.com/indianerbande/c4ml",
+          homepage: "https://github.com/reitboeck/c4ml",
           bin: "C4thedral",
           icon: path.resolve(__dirname, "assets/icon.png"),
           categories: ["Development"],

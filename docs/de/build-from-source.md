@@ -37,7 +37,7 @@ anderen Node.js-Hauptversion früh und verständlich ab.
 ### Mit Git
 
 ```shell
-git clone https://github.com/indianerbande/c4ml.git
+git clone https://github.com/reitboeck/c4ml.git
 cd c4ml
 ```
 
