@@ -36,7 +36,7 @@ early on a different Node.js major version.
 ### With Git
 
 ```shell
-git clone https://github.com/indianerbande/c4ml.git
+git clone https://github.com/reitboeck/c4ml.git
 cd c4ml
 ```
 

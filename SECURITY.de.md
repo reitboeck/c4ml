@@ -15,7 +15,7 @@ Veröffentliche einen vermuteten Sicherheitsfehler nicht in einem öffentlichen
 Issue. Verwende das private Formular für Sicherheitsmeldungen dieses
 Repositories:
 
-https://github.com/indianerbande/c4ml/security/advisories/new
+https://github.com/reitboeck/c4ml/security/advisories/new
 
 Nenne den betroffenen Commit oder die Version, das Betriebssystem,
 Reproduktionsschritte und die erwartete Auswirkung. Entferne
